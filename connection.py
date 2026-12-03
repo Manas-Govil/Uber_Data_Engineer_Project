@@ -37,7 +37,7 @@ def send_to_event_hub(ride_data=None, batch_size=1):
         # Create event with ride data 
         event = EventData(ride_json)
             
-        # Add event to batcha
+        # Add event to batch
         event_batch.add(event)
 
         # Send batch to Event Hub
